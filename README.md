@@ -4,7 +4,7 @@
 |Repository | Ratepay Module for Magento 2
 |------|----------
 |Author | Robert Müller
-|Module-Version | `3.0.1`
+|Module-Version | `3.0.2`
 |Compatibility | Magento 2.3.0 - 2.4.x
 |Link | http://www.ratepay.com
 |Mail | integration@ratepay.com
@@ -22,6 +22,9 @@ php bin/magento cache:flush
 ````
 
 ## Changelog
+
+### Version 3.0.2 - Released 2026-12-02
+* update ratepay/php-library to version 2.0.2
 
 ### Version 3.0.1 - Released 2026-11-19
 * Fixed CCD2 handling after address change and SECCI basket mismatch
